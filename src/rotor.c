@@ -91,6 +91,6 @@ void analyze(Monitor *m, Workspace *w, const int16_t x[N_SAMPLES], Reading *out)
         uint64_t score = power * gain * gain;
         if (k && score > best) { peak = k; best = score; }
     }
-    out->peak_hz = peak * (SAMPLE_HZ / N_SAMPLES);
+    out->peak_hz = (peak * SAMPLE_HZ + N_SAMPLES/2) / N_SAMPLES;
     update_alarm(m, out);
 }

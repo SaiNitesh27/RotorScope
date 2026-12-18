@@ -9,4 +9,10 @@ test: rotor
 demo: rotor
 	python3 tools/demo.py
 clean:
-	rm -f rotor
+	rm -f rotor board-core.o board-test
+
+.PHONY: board-test
+board-test:
+	$(CC) $(CFLAGS) -DROTOR_SAMPLE_HZ=1600 -c src/rotor.c -o board-core.o
+	$(CXX) -std=c++14 -Wall -Wextra -Werror -Itests/mock -DROTOR_SAMPLE_HZ=1600 tests/board.cpp board-core.o -o board-test
+	./board-test

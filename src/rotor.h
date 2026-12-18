@@ -2,7 +2,10 @@
 #define ROTOR_H
 #include <stdint.h>
 
-enum { N_SAMPLES = 256, SAMPLE_HZ = 2048, BINS = 129 };
+#ifndef ROTOR_SAMPLE_HZ
+#define ROTOR_SAMPLE_HZ 2048
+#endif
+enum { N_SAMPLES = 256, SAMPLE_HZ = ROTOR_SAMPLE_HZ, BINS = 129 };
 typedef struct {
     int32_t re[N_SAMPLES], im[N_SAMPLES];
 } Workspace;
