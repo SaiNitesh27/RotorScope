@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 460" width="960" height="460">
+<title>Simulated vibration and alarm state across fourteen frames</title>
+<rect width="960" height="460" rx="18" fill="#102636"/>
+<text x="40" y="48" fill="white" font-family="sans-serif" font-size="26">RotorScope   /   Simulated motor vibration</text>
+<text x="40" y="82" fill="#b2c7d5" font-family="sans-serif" font-size="16">2,048 samples/s     •     125 ms per frame     •     8 Hz per bin</text>
+<text x="40" y="136" fill="white" font-family="sans-serif" font-size="19">AC RMS  (mg)</text>
+<text x="560" y="136" fill="white" font-family="sans-serif" font-size="19">Frame 7   /   Peak amplitude (mg)</text>
+<text x="40" y="345.0" fill="#b2c7d5" font-family="sans-serif" font-size="14">0</text>
+<rect x="80" y="340.0" width="420" height="1" fill="#385464" rx="2"/>
+<text x="40" y="285.0" fill="#b2c7d5" font-family="sans-serif" font-size="14">200</text>
+<rect x="80" y="280.0" width="420" height="1" fill="#385464" rx="2"/>
+<text x="40" y="225.0" fill="#b2c7d5" font-family="sans-serif" font-size="14">400</text>
+<rect x="80" y="220.0" width="420" height="1" fill="#385464" rx="2"/>
+<text x="40" y="165.0" fill="#b2c7d5" font-family="sans-serif" font-size="14">600</text>
+<rect x="80" y="160.0" width="420" height="1" fill="#385464" rx="2"/>
+<rect x="84" y="308.5" width="21" height="31.5" fill="#64e7c5" rx="2"/>
+<rect x="84" y="357" width="21" height="9" fill="#385464" rx="2"/>
+<text x="88" y="388" fill="#b2c7d5" font-family="sans-serif" font-size="13">1</text>
+<rect x="114" y="308.2" width="21" height="31.799999999999997" fill="#64e7c5" rx="2"/>
+<rect x="114" y="357" width="21" height="9" fill="#385464" rx="2"/>
+<text x="118" y="388" fill="#b2c7d5" font-family="sans-serif" font-size="13">2</text>
+<rect x="144" y="308.2" width="21" height="31.799999999999997" fill="#64e7c5" rx="2"/>
+<rect x="144" y="357" width="21" height="9" fill="#385464" rx="2"/>
+<text x="148" y="388" fill="#b2c7d5" font-family="sans-serif" font-size="13">3</text>
+<rect x="174" y="307.9" width="21" height="32.1" fill="#64e7c5" rx="2"/>
+<rect x="174" y="357" width="21" height="9" fill="#385464" rx="2"/>
+<text x="178" y="388" fill="#b2c7d5" font-family="sans-serif" font-size="13">4</text>
+<rect x="204" y="178.0" width="21" height="162.0" fill="#64e7c5" rx="2"/>
+<rect x="204" y="357" width="21" height="9" fill="#385464" rx="2"/>
+<text x="208" y="388" fill="#b2c7d5" font-family="sans-serif" font-size="13">5</text>
+<rect x="234" y="177.70000000000002" width="21" height="162.29999999999998" fill="#64e7c5" rx="2"/>
+<rect x="234" y="357" width="21" height="9" fill="#385464" rx="2"/>
+<text x="238" y="388" fill="#b2c7d5" font-family="sans-serif" font-size="13">6</text>
+<rect x="264" y="178.0" width="21" height="162.0" fill="#64e7c5" rx="2"/>
+<rect x="264" y="357" width="21" height="9" fill="#ffb468" rx="2"/>
+<text x="268" y="388" fill="#b2c7d5" font-family="sans-serif" font-size="13">7</text>
+<rect x="294" y="177.4" width="21" height="162.6" fill="#64e7c5" rx="2"/>
+<rect x="294" y="357" width="21" height="9" fill="#ffb468" rx="2"/>
+<text x="298" y="388" fill="#b2c7d5" font-family="sans-serif" font-size="13">8</text>
+<rect x="324" y="177.1" width="21" height="162.9" fill="#64e7c5" rx="2"/>
+<rect x="324" y="357" width="21" height="9" fill="#ffb468" rx="2"/>
+<text x="328" y="388" fill="#b2c7d5" font-family="sans-serif" font-size="13">9</text>
+<rect x="354" y="177.70000000000002" width="21" height="162.29999999999998" fill="#64e7c5" rx="2"/>
+<rect x="354" y="357" width="21" height="9" fill="#ffb468" rx="2"/>
+<text x="358" y="388" fill="#b2c7d5" font-family="sans-serif" font-size="13">10</text>
+<rect x="384" y="307.6" width="21" height="32.4" fill="#64e7c5" rx="2"/>
+<rect x="384" y="357" width="21" height="9" fill="#ffb468" rx="2"/>
+<text x="388" y="388" fill="#b2c7d5" font-family="sans-serif" font-size="13">11</text>
+<rect x="414" y="308.5" width="21" height="31.5" fill="#64e7c5" rx="2"/>
+<rect x="414" y="357" width="21" height="9" fill="#385464" rx="2"/>
+<text x="418" y="388" fill="#b2c7d5" font-family="sans-serif" font-size="13">12</text>
+<rect x="444" y="308.5" width="21" height="31.5" fill="#64e7c5" rx="2"/>
+<rect x="444" y="357" width="21" height="9" fill="#385464" rx="2"/>
+<text x="448" y="388" fill="#b2c7d5" font-family="sans-serif" font-size="13">13</text>
+<rect x="474" y="308.5" width="21" height="31.5" fill="#64e7c5" rx="2"/>
+<rect x="474" y="357" width="21" height="9" fill="#385464" rx="2"/>
+<text x="478" y="388" fill="#b2c7d5" font-family="sans-serif" font-size="13">14</text>
+<text x="40" y="428" fill="#ffb468" font-family="sans-serif" font-size="16">Orange marks frames with the alarm active</text>
+<rect x="562" y="340.0" width="10" height="0.0" fill="#64e7c5" rx="2"/>
+<text x="556" y="366" fill="#b2c7d5" font-family="sans-serif" font-size="14">0</text>
+<rect x="576" y="339.79" width="10" height="0.21" fill="#64e7c5" rx="2"/>
+<rect x="590" y="339.79" width="10" height="0.21" fill="#64e7c5" rx="2"/>
+<rect x="604" y="339.79" width="10" height="0.21" fill="#64e7c5" rx="2"/>
+<rect x="618" y="339.37" width="10" height="0.63" fill="#64e7c5" rx="2"/>
+<text x="612" y="366" fill="#b2c7d5" font-family="sans-serif" font-size="14">32</text>
+<rect x="632" y="339.37" width="10" height="0.63" fill="#64e7c5" rx="2"/>
+<rect x="646" y="339.58" width="10" height="0.42" fill="#64e7c5" rx="2"/>
+<rect x="660" y="260.62" width="10" height="79.38" fill="#64e7c5" rx="2"/>
+<rect x="674" y="180.61" width="10" height="159.39" fill="#64e7c5" rx="2"/>
+<text x="666" y="170.61" fill="#64e7c5" font-family="sans-serif" font-size="15">759</text>
+<text x="668" y="366" fill="#b2c7d5" font-family="sans-serif" font-size="14">64</text>
+<rect x="688" y="260.40999999999997" width="10" height="79.59" fill="#64e7c5" rx="2"/>
+<rect x="702" y="339.58" width="10" height="0.42" fill="#64e7c5" rx="2"/>
+<rect x="716" y="339.79" width="10" height="0.21" fill="#64e7c5" rx="2"/>
+<rect x="730" y="339.79" width="10" height="0.21" fill="#64e7c5" rx="2"/>
+<text x="724" y="366" fill="#b2c7d5" font-family="sans-serif" font-size="14">96</text>
+<rect x="744" y="339.37" width="10" height="0.63" fill="#64e7c5" rx="2"/>
+<rect x="758" y="339.58" width="10" height="0.42" fill="#64e7c5" rx="2"/>
+<rect x="772" y="330.34" width="10" height="9.66" fill="#64e7c5" rx="2"/>
+<rect x="786" y="321.31" width="10" height="18.689999999999998" fill="#64e7c5" rx="2"/>
+<text x="778" y="311.31" fill="#64e7c5" font-family="sans-serif" font-size="15">89</text>
+<text x="780" y="366" fill="#b2c7d5" font-family="sans-serif" font-size="14">128</text>
+<rect x="800" y="330.97" width="10" height="9.03" fill="#64e7c5" rx="2"/>
+<rect x="814" y="339.58" width="10" height="0.42" fill="#64e7c5" rx="2"/>
+<rect x="828" y="339.79" width="10" height="0.21" fill="#64e7c5" rx="2"/>
+<rect x="842" y="339.58" width="10" height="0.42" fill="#64e7c5" rx="2"/>
+<text x="836" y="366" fill="#b2c7d5" font-family="sans-serif" font-size="14">160</text>
+<rect x="856" y="339.58" width="10" height="0.42" fill="#64e7c5" rx="2"/>
+<rect x="870" y="339.37" width="10" height="0.63" fill="#64e7c5" rx="2"/>
+<rect x="884" y="339.37" width="10" height="0.63" fill="#64e7c5" rx="2"/>
+<rect x="898" y="339.79" width="10" height="0.21" fill="#64e7c5" rx="2"/>
+<text x="892" y="366" fill="#b2c7d5" font-family="sans-serif" font-size="14">192</text>
+<rect x="560" y="340" width="350" height="1" fill="#b2c7d5" rx="2"/>
+<text x="560" y="396" fill="#b2c7d5" font-family="sans-serif" font-size="16">Frequency (Hz)   •   first 25 bins</text>
+<text x="560" y="428" fill="#64e7c5" font-family="sans-serif" font-size="18">Dominant frequency: 64 Hz</text>
+</svg>
