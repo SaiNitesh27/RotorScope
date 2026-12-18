@@ -1,0 +1,4 @@
+/rotor
+*.o
+__pycache__/
+.venv/
